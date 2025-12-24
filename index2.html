@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profesional - Pink Series</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Skema Warna Pink Baru */
+        .pink-gradient {
+            background: linear-gradient(135deg, #db2777 0%, #9d174d 100%);a
+        }
+
+        .text-pink-custom {
+            color: #db2777;
+        }
+
+        .bg-pink-custom {
+            background-color: #db2777;
+        }
+
+        .border-pink-custom {
+            border-color: #db2777;
+        }
+
+        /* Smooth Transition for Back to Top */
+        #backToTop {
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        #backToTop.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Kustomisasi scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fff1f2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #db2777;
+            border-radius: 10px;
+        }
+
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+        .animate-blob {
+            animation: blob 7s infinite;
+        }
+    </style>
+</head>
+<body class="bg-rose-50/30 text-slate-900">
+
+    <!-- Header / Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md border-b border-rose-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-pink-600 tracking-tighter">PINK<span class="text-slate-800">PORT.</span></a>
+            
+            <ul class="hidden md:flex space-x-6 font-medium">
+                <li><a href="#home" class="hover:text-pink-600 transition">Beranda</a></li>
+                <li><a href="#about" class="hover:text-pink-600 transition">Tentang</a></li>
+                <li><a href="#services" class="hover:text-pink-600 transition">Layanan</a></li>
+                <li><a href="#projects" class="hover:text-pink-600 transition">Proyek</a></li>
+                <li><a href="#pricing" class="hover:text-pink-600 transition">Harga</a></li>
+                <li><a href="#blog" class="hover:text-pink-600 transition">Blog</a></li>
+                <li><a href="#contact" class="hover:text-pink-600 transition">Kontak</a></li>
+            </ul>
+
+            <a href="#contact" class="bg-pink-custom text-white px-6 py-2 rounded-full font-semibold hover:bg-pink-700 transition hidden md:block shadow-lg shadow-pink-200">
+                Mulai Sekarang
+            </a>
+
+            <!-- Mobile Menu Icon -->
+            <button class="md:hidden text-2xl text-slate-800">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Section: Home / Hero -->
+    <section id="home" class="pt-32 pb-24 px-6 pink-gradient text-white overflow-hidden relative">
+        <div class="container mx-auto flex flex-col md:flex-row items-center relative z-10">
+            <div class="md:w-1/2 space-y-6">
+                <div class="inline-block px-4 py-1 rounded-full bg-pink-400/30 border border-pink-300/30 text-sm font-semibold tracking-wide">
+                    Kreativitas Tanpa Batas
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">Ekspresikan Ide Digital Anda</h1>
+                <p class="text-lg opacity-90 max-w-lg">Kami membantu brand Anda tampil menonjol dengan estetika modern dan fungsionalitas tingkat tinggi.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="bg-white text-pink-600 px-8 py-4 rounded-xl font-bold hover:bg-rose-50 transition shadow-xl">Portofolio Kami</a>
+                    <a href="#contact" class="border-2 border-white/50 px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-pink-600 transition">Konsultasi Gratis</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 relative">
+                <div class="absolute -top-10 -left-10 w-32 h-32 bg-rose-400 rounded-full mix-blend-multiply filter blur-xl opacity-40 animate-blob"></div>
+                <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-fuchsia-400 rounded-full mix-blend-multiply filter blur-xl opacity-40 animate-blob" style="animation-delay: 2s;"></div>
+                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=2564&auto=format&fit=crop" alt="Hero Image" class="rounded-2xl shadow-2xl relative z-10 border border-white/20">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: About -->
+    <section id="about" class="py-24 px-6 bg-white">
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=2564&auto=format&fit=crop" alt="About Us" class="rounded-3xl shadow-2xl h-[500px] w-full object-cover">
+                <div class="absolute -bottom-6 -right-6 bg-pink-600 text-white p-6 rounded-2xl shadow-xl hidden md:block">
+                    <div class="text-3xl font-bold">150+</div>
+                    <div class="text-sm">Klien Senang</div>
+                </div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <span class="text-pink-600 font-bold tracking-widest uppercase text-sm italic">Filosofi Kami</span>
+                <h2 class="text-4xl font-bold text-slate-900">Membawa Warna Baru ke Dunia Digital</h2>
+                <p class="text-slate-600 leading-relaxed">Kami percaya bahwa desain yang baik adalah tentang bagaimana perasaan pengguna saat menggunakannya. Dengan sentuhan pink yang berani, kami menghadirkan antarmuka yang ramah dan menarik.</p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="flex items-center space-x-3 text-slate-700"><i class="fas fa-heart text-pink-500"></i> <span class="font-medium">Passion & Love</span></div>
+                    <div class="flex items-center space-x-3 text-slate-700"><i class="fas fa-magic text-pink-500"></i> <span class="font-medium">Desain Ajaib</span></div>
+                    <div class="flex items-center space-x-3 text-slate-700"><i class="fas fa-gem text-pink-500"></i> <span class="font-medium">Kualitas Berlian</span></div>
+                    <div class="flex items-center space-x-3 text-slate-700"><i class="fas fa-smile text-pink-500"></i> <span class="font-medium">Kepuasan Klien</span></div>
+                </div>
+                <button class="bg-pink-custom text-white px-8 py-3 rounded-lg font-bold hover:bg-pink-700 transition shadow-lg shadow-rose-100">Kisah Kami</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Services -->
+    <section id="services" class="py-24 px-6 bg-rose-50/50">
+        <div class="container mx-auto text-center mb-16">
+            <span class="text-pink-600 font-bold tracking-widest uppercase text-sm">Spesialisasi</span>
+            <h2 class="text-4xl font-bold mt-2">Layanan yang Kami Sempurnakan</h2>
+        </div>
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-10 rounded-2xl shadow-sm border border-rose-100 hover:shadow-xl hover:border-pink-300 transition-all group">
+                <div class="w-16 h-16 bg-rose-50 text-pink-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-pink-600 group-hover:text-white transition-all duration-300">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">UI/UX Design</h3>
+                <p class="text-slate-600 leading-relaxed">Menciptakan alur pengguna yang intuitif dengan estetika visual yang tidak terlupakan.</p>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-sm border border-rose-100 hover:shadow-xl hover:border-pink-300 transition-all group">
+                <div class="w-16 h-16 bg-rose-50 text-pink-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-pink-600 group-hover:text-white transition-all duration-300">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Branding Identity</h3>
+                <p class="text-slate-600 leading-relaxed">Membangun identitas brand yang kuat dari logo hingga strategi komunikasi visual.</p>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-sm border border-rose-100 hover:shadow-xl hover:border-pink-300 transition-all group">
+                <div class="w-16 h-16 bg-rose-50 text-pink-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-pink-600 group-hover:text-white transition-all duration-300">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">E-Commerce Solution</h3>
+                <p class="text-slate-600 leading-relaxed">Platform penjualan online yang dirancang untuk konversi maksimal dan kemudahan manajemen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Features -->
+    <section id="features" class="py-24 px-6 bg-white">
+        <div class="container mx-auto flex flex-col md:flex-row-reverse items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2671&auto=format&fit=crop" alt="Features" class="rounded-3xl shadow-xl">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-8">Fitur yang Memanjakan Bisnis Anda</h2>
+                <div class="space-y-8">
+                    <div class="flex gap-4 p-6 rounded-2xl hover:bg-rose-50 transition">
+                        <div class="flex-shrink-0 text-pink-600 text-2xl"><i class="fas fa-bolt"></i></div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2">Kecepatan Kilat</h4>
+                            <p class="text-slate-600">Teknologi optimasi gambar dan kode untuk loading website di bawah 2 detik.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-6 rounded-2xl hover:bg-rose-50 transition">
+                        <div class="flex-shrink-0 text-pink-600 text-2xl"><i class="fas fa-fingerprint"></i></div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-2">Keamanan Unik</h4>
+                            <p class="text-slate-600">Enkripsi data terbaru untuk memastikan privasi Anda dan pelanggan tetap terjaga.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Projects -->
+    <section id="projects" class="py-24 px-6 bg-slate-900 text-white">
+        <div class="container mx-auto text-center mb-16">
+            <span class="text-pink-500 font-bold tracking-widest uppercase">Eksplorasi</span>
+            <h2 class="text-4xl font-bold mt-2">Koleksi Proyek Kreatif</h2>
+        </div>
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group relative overflow-hidden rounded-2xl aspect-video">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=2564&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-pink-900/80 flex flex-col justify-center items-center p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
+                    <h4 class="text-2xl font-bold">Beauty App</h4>
+                    <p class="text-pink-200 mt-2">Mobile Application</p>
+                    <a href="#" class="mt-4 px-6 py-2 bg-white text-pink-900 rounded-full text-sm font-bold hover:bg-rose-100 transition">Lihat Case Study</a>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-video">
+                <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?q=80&w=2670&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-pink-900/80 flex flex-col justify-center items-center p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
+                    <h4 class="text-2xl font-bold">Dashboard Bisnis</h4>
+                    <p class="text-pink-200 mt-2">SaaS Development</p>
+                    <a href="#" class="mt-4 px-6 py-2 bg-white text-pink-900 rounded-full text-sm font-bold hover:bg-rose-100 transition">Lihat Case Study</a>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-video">
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-pink-900/80 flex flex-col justify-center items-center p-6 translate-y-full group-hover:translate-y-0 transition duration-500">
+                    <h4 class="text-2xl font-bold">Modern Branding</h4>
+                    <p class="text-pink-200 mt-2">Visual Identity</p>
+                    <a href="#" class="mt-4 px-6 py-2 bg-white text-pink-900 rounded-full text-sm font-bold hover:bg-rose-100 transition">Lihat Case Study</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Team -->
+    <section id="team" class="py-24 px-6 bg-white text-center">
+        <div class="container mx-auto">
+            <span class="text-pink-600 font-bold tracking-widest uppercase text-sm">Pikiran Kreatif</span>
+            <h2 class="text-4xl font-bold mt-2 mb-16">Tim di Balik Keajaiban</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12">
+                <div class="space-y-4 group">
+                    <div class="relative overflow-hidden rounded-full mx-auto w-48 h-48 ring-4 ring-rose-50 group-hover:ring-pink-200 transition">
+                        <img src="https://i.pravatar.cc/300?img=26" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Natasha Rose</h4>
+                        <p class="text-pink-600 font-medium">Creative Director</p>
+                    </div>
+                </div>
+                <div class="space-y-4 group">
+                    <div class="relative overflow-hidden rounded-full mx-auto w-48 h-48 ring-4 ring-rose-50 group-hover:ring-pink-200 transition">
+                        <img src="https://i.pravatar.cc/300?img=47" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Dimas Pinky</h4>
+                        <p class="text-pink-600 font-medium">Senior UI/UX</p>
+                    </div>
+                </div>
+                <div class="space-y-4 group">
+                    <div class="relative overflow-hidden rounded-full mx-auto w-48 h-48 ring-4 ring-rose-50 group-hover:ring-pink-200 transition">
+                        <img src="https://i.pravatar.cc/300?img=32" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Siska Amora</h4>
+                        <p class="text-pink-600 font-medium">Lead Developer</p>
+                    </div>
+                </div>
+                <div class="space-y-4 group">
+                    <div class="relative overflow-hidden rounded-full mx-auto w-48 h-48 ring-4 ring-rose-50 group-hover:ring-pink-200 transition">
+                        <img src="https://i.pravatar.cc/300?img=44" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Kevin Magenta</h4>
+                        <p class="text-pink-600 font-medium">Brand Strategist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Pricing -->
+    <section id="pricing" class="py-24 px-6 bg-rose-50/50">
+        <div class="container mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold">Investasi Masa Depan</h2>
+            <p class="text-slate-500 mt-4">Pilih paket yang paling mendukung impian digital Anda.</p>
+        </div>
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-rose-100">
+                <h4 class="text-xl font-bold mb-2 text-slate-800">Basic Pink</h4>
+                <div class="text-4xl font-bold mb-6 text-pink-600">Rp 3.5jt</div>
+                <ul class="space-y-4 mb-8 text-slate-600 text-left text-sm">
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Landing Page Estetik</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Responsif Mobile</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Free SSL & Hosting</li>
+                    <li><i class="fas fa-times text-slate-300 mr-2"></i> Custom E-Commerce</li>
+                </ul>
+                <button class="w-full py-3 rounded-xl border-2 border-pink-500 text-pink-500 font-bold hover:bg-pink-500 hover:text-white transition">Dapatkan Sekarang</button>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-2xl border-2 border-pink-600 relative z-10 scale-105">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-pink-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Most Loved</div>
+                <h4 class="text-xl font-bold mb-2 text-slate-800">Sweet Business</h4>
+                <div class="text-4xl font-bold mb-6 text-pink-600">Rp 8.5jt</div>
+                <ul class="space-y-4 mb-8 text-slate-600 text-left text-sm">
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Company Profile Lengkap</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> SEO On-Page Advanced</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Integrasi Media Sosial</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> 10 Email Bisnis</li>
+                </ul>
+                <button class="w-full py-3 rounded-xl bg-pink-600 text-white font-bold hover:bg-pink-700 transition shadow-lg shadow-rose-200">Dapatkan Sekarang</button>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-rose-100">
+                <h4 class="text-xl font-bold mb-2 text-slate-800">Enterprise</h4>
+                <div class="text-4xl font-bold mb-6 text-pink-600">Custom</div>
+                <ul class="space-y-4 mb-8 text-slate-600 text-left text-sm">
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Sistem Kustom Penuh</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Aplikasi Mobile Cross</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Maintenance Selamanya</li>
+                    <li><i class="fas fa-check text-pink-500 mr-2"></i> Dedicated Manager</li>
+                </ul>
+                <button class="w-full py-3 rounded-xl border-2 border-pink-500 text-pink-500 font-bold hover:bg-pink-500 hover:text-white transition">Hubungi Spesialis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Testimonials -->
+    <section id="testimonials" class="py-24 px-6 bg-white overflow-hidden">
+        <div class="container mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/3">
+                    <span class="text-pink-600 font-bold tracking-widest uppercase text-sm">Cinta Dari Klien</span>
+                    <h2 class="text-4xl font-bold mb-6 mt-2 text-slate-900">Kata Mereka Tentang Sentuhan Kami</h2>
+                    <div class="flex items-center gap-2 text-2xl font-bold">
+                        <span class="text-pink-600">5.0/5</span>
+                        <div class="text-rose-400 text-sm">
+                            <i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i><i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-rose-50 p-8 rounded-3xl relative border border-rose-100">
+                        <i class="fas fa-quote-left absolute top-6 left-6 text-pink-200 text-4xl opacity-50"></i>
+                        <p class="text-slate-700 mb-6 relative z-10 italic">"Gak nyangka tema pink bisa seprofesional ini! Website butik saya sekarang jadi bahan pembicaraan karena sangat cantik."</p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://i.pravatar.cc/100?img=31" class="w-12 h-12 rounded-full ring-2 ring-white">
+                            <div>
+                                <h5 class="font-bold text-slate-900">Amanda Syarief</h5>
+                                <p class="text-xs text-pink-600 font-bold uppercase tracking-wider">Owner - Bloom Fashion</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-rose-50 p-8 rounded-3xl relative border border-rose-100">
+                        <i class="fas fa-quote-left absolute top-6 left-6 text-pink-200 text-4xl opacity-50"></i>
+                        <p class="text-slate-700 mb-6 relative z-10 italic">"Timnya sangat kreatif dan memahami estetika modern. User experience-nya bener-bener smooth banget!"</p>
+                        <div class="flex items-center gap-4">
+                            <img src="https://i.pravatar.cc/100?img=21" class="w-12 h-12 rounded-full ring-2 ring-white">
+                            <div>
+                                <h5 class="font-bold text-slate-900">Reza Aditya</h5>
+                                <p class="text-xs text-pink-600 font-bold uppercase tracking-wider">Creative Lead - GoStudio</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: FAQ -->
+    <section id="faq" class="py-24 px-6 bg-rose-50/30">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-4xl font-bold text-center mb-16 text-slate-900">Ruang Jawaban</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose-100 hover:border-pink-300 transition">
+                    <h5 class="font-bold text-lg mb-3 flex items-center gap-2 text-slate-800">
+                        <i class="fas fa-dot-circle text-pink-500"></i>
+                        Apa bisa kustom warna lain?
+                    </h5>
+                    <p class="text-slate-600 text-sm leading-relaxed">Tentu! Meskipun kami ahli di warna pink, kami bisa menyesuaikan palet warna sesuai brand guidelines perusahaan Anda.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose-100 hover:border-pink-300 transition">
+                    <h5 class="font-bold text-lg mb-3 flex items-center gap-2 text-slate-800">
+                        <i class="fas fa-dot-circle text-pink-500"></i>
+                        Support-nya sampai kapan?
+                    </h5>
+                    <p class="text-slate-600 text-sm leading-relaxed">Kami memberikan garansi maintenance selama 6 bulan setelah proyek selesai untuk memastikan tidak ada kendala teknis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Blog -->
+    <section id="blog" class="py-24 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-end mb-16">
+                <div class="text-left">
+                    <span class="text-pink-600 font-bold tracking-widest uppercase text-sm">Update Seru</span>
+                    <h2 class="text-4xl font-bold mt-2 text-slate-900">Inspirasi Dari Blog Kami</h2>
+                </div>
+                <a href="#" class="text-pink-600 font-bold flex items-center gap-2 hover:gap-4 transition-all">Baca Lebih Banyak <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group">
+                    <div class="overflow-hidden rounded-2xl mb-6 shadow-xl relative">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=2574&auto=format&fit=crop" class="group-hover:scale-110 transition duration-500 aspect-video object-cover">
+                        <div class="absolute inset-0 bg-pink-600/10 group-hover:bg-transparent transition"></div>
+                    </div>
+                    <span class="text-pink-600 font-bold text-xs uppercase bg-rose-50 px-3 py-1 rounded-full">Trend 2024</span>
+                    <h4 class="text-xl font-bold mt-4 group-hover:text-pink-600 transition text-slate-900">Mengapa Warna Cerah Meningkatkan Konversi?</h4>
+                    <p class="text-slate-500 mt-4 text-sm leading-relaxed">Pelajari psikologi warna di balik desain antarmuka yang sukses...</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-2xl mb-6 shadow-xl relative">
+                        <img src="https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=2670&auto=format&fit=crop" class="group-hover:scale-110 transition duration-500 aspect-video object-cover">
+                        <div class="absolute inset-0 bg-pink-600/10 group-hover:bg-transparent transition"></div>
+                    </div>
+                    <span class="text-pink-600 font-bold text-xs uppercase bg-rose-50 px-3 py-1 rounded-full">UI Design</span>
+                    <h4 class="text-xl font-bold mt-4 group-hover:text-pink-600 transition text-slate-900">Evolusi Minimalisme di Era Digital Modern</h4>
+                    <p class="text-slate-500 mt-4 text-sm leading-relaxed">Bagaimana menjaga desain tetap bersih namun penuh karakter...</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-2xl mb-6 shadow-xl relative">
+                        <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?q=80&w=2600&auto=format&fit=crop" class="group-hover:scale-110 transition duration-500 aspect-video object-cover">
+                        <div class="absolute inset-0 bg-pink-600/10 group-hover:bg-transparent transition"></div>
+                    </div>
+                    <span class="text-pink-600 font-bold text-xs uppercase bg-rose-50 px-3 py-1 rounded-full">Inspirasi</span>
+                    <h4 class="text-xl font-bold mt-4 group-hover:text-pink-600 transition text-slate-900">Membangun Portofolio yang Mencuri Perhatian</h4>
+                    <p class="text-slate-500 mt-4 text-sm leading-relaxed">Tips menyusun karya terbaik Anda agar dilirik oleh HR agensi dunia...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Contact -->
+    <section id="contact" class="py-24 px-6 bg-slate-950 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-pink-600/10 rounded-full -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-pink-600/10 rounded-full -ml-32 -mb-32"></div>
+        <div class="container mx-auto">
+            <div class="flex flex-col lg:flex-row gap-16 relative z-10">
+                <div class="lg:w-1/2 space-y-8">
+                    <h2 class="text-4xl font-bold leading-tight">Mari Bicara Tentang Proyek Manis Anda</h2>
+                    <p class="text-slate-400">Pintu kami selalu terbuka untuk diskusi kreatif. Jangan ragu untuk menyapa!</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-pink-600 rounded-2xl flex items-center justify-center shrink-0"><i class="fas fa-heart"></i></div>
+                            <div>
+                                <h5 class="font-bold mb-1">Studio Kami</h5>
+                                <p class="text-slate-400 text-sm leading-relaxed">Pink Loft, Lantai 2. Sudirman Hills, Jakarta.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-pink-600 rounded-2xl flex items-center justify-center shrink-0"><i class="fas fa-envelope-open"></i></div>
+                            <div>
+                                <h5 class="font-bold mb-1">Sapa Kami</h5>
+                                <p class="text-slate-400 text-sm">love@pinkport.id</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 bg-white p-8 md:p-12 rounded-3xl text-slate-900 shadow-2xl">
+                    <form class="space-y-6">
+                        <div class="space-y-2">
+                            <label class="font-bold text-sm text-slate-700">Nama Panggilan</label>
+                            <input type="text" placeholder="Siapa nama Anda?" class="w-full px-5 py-4 rounded-xl bg-rose-50/50 border border-rose-100 focus:outline-none focus:border-pink-500 transition">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-bold text-sm text-slate-700">Email Aktif</label>
+                            <input type="email" placeholder="halo@bisnisanda.com" class="w-full px-5 py-4 rounded-xl bg-rose-50/50 border border-rose-100 focus:outline-none focus:border-pink-500 transition">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-bold text-sm text-slate-700">Pesan Manis Anda</label>
+                            <textarea rows="4" placeholder="Apa yang sedang Anda pikirkan?" class="w-full px-5 py-4 rounded-xl bg-rose-50/50 border border-rose-100 focus:outline-none focus:border-pink-500 transition"></textarea>
+                        </div>
+                        <button class="w-full bg-pink-600 text-white font-bold py-4 rounded-xl hover:bg-pink-700 transition shadow-lg shadow-rose-100 flex items-center justify-center gap-2">
+                            Kirim Cinta <i class="fas fa-heart"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-20 px-6 border-t border-slate-900">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="space-y-6">
+                <div class="text-2xl font-bold text-pink-500 tracking-tighter">PINK<span class="text-white">PORT.</span></div>
+                <p class="text-slate-400 text-sm leading-relaxed">Memberikan sentuhan estetika pada setiap pixel untuk menciptakan pengalaman digital yang mencintai penggunanya.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-pink-600 hover:border-pink-600 transition"><i class="fab fa-dribbble"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-pink-600 hover:border-pink-600 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-slate-800 flex items-center justify-center hover:bg-pink-600 hover:border-pink-600 transition"><i class="fab fa-behance"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-slate-200">Navigasi</h5>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="#about" class="hover:text-pink-500 transition">Cerita Kami</a></li>
+                    <li><a href="#services" class="hover:text-pink-500 transition">Keahlian</a></li>
+                    <li><a href="#projects" class="hover:text-pink-500 transition">Karya</a></li>
+                    <li><a href="#blog" class="hover:text-pink-500 transition">Wawasan</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-slate-200">Kategori Proyek</h5>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="#" class="hover:text-pink-500 transition">Aplikasi Mobile</a></li>
+                    <li><a href="#" class="hover:text-pink-500 transition">Desain Visual</a></li>
+                    <li><a href="#" class="hover:text-pink-500 transition">Web Agensi</a></li>
+                    <li><a href="#" class="hover:text-pink-500 transition">Branding Studio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-slate-200">Update Proyek</h5>
+                <p class="text-slate-400 text-sm mb-4">Mari terhubung dan dapatkan info promo layanan desain kami.</p>
+                <div class="flex">
+                    <input type="email" placeholder="Email Anda" class="bg-slate-900 border border-slate-800 px-4 py-2 rounded-l-lg focus:outline-none w-full text-sm">
+                    <button class="bg-pink-600 px-4 py-2 rounded-r-lg hover:bg-pink-700 transition"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto pt-10 border-t border-slate-900 text-center text-slate-500 text-sm">
+            © 2024 PinkPort Creative Agency. Dibuat dengan <i class="fas fa-heart text-pink-600 mx-1"></i> untuk Masa Depan.
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-14 h-14 bg-pink-600 text-white rounded-full shadow-2xl flex items-center justify-center text-xl hover:bg-pink-700 hover:-translate-y-2 z-[99] ring-4 ring-pink-500/20" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to Top functionality
+        const backToTopBtn = document.getElementById('backToTop');
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
